@@ -1,0 +1,31 @@
+{
+  "name": "Meridian Instruments",
+  "dataColors": [
+    "#2E4A5B", "#C77CA0", "#4E7081", "#9B5C7A", "#6E8A99",
+    "#B98AA6", "#3E5C6E", "#D9A6BE", "#5A7B8B", "#86535F",
+    "#7FA0AE", "#A56B86"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#33414B",
+  "tableAccent": "#2E4A5B",
+  "good": "#3E7D5A",
+  "neutral": "#D8973C",
+  "bad": "#9B4A4A",
+  "maximum": "#2E4A5B",
+  "minimum": "#D9E2E7",
+  "textClasses": {
+    "title": { "color": "#33414B", "fontFace": "Segoe UI Semibold", "fontSize": 14 },
+    "header": { "color": "#33414B", "fontFace": "Segoe UI Semibold", "fontSize": 12 },
+    "label": { "color": "#6F7D86", "fontFace": "Segoe UI", "fontSize": 10 },
+    "callout": { "color": "#2E4A5B", "fontFace": "Segoe UI Semibold", "fontSize": 28 }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E7EAEC" } }, "radius": 4 }],
+        "title": [{ "fontColor": { "solid": { "color": "#33414B" } }, "alignment": "left" }]
+      }
+    }
+  }
+}

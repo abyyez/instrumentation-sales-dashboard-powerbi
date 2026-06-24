@@ -1,0 +1,361 @@
+CustomerKey,CustomerName,Industry,Region,Country,AcquisitionFY,CustomerType
+1,Frontier Process Co Ltd,HVACR / Building Management,Thailand,Thailand,FY2024,Existing
+2,Helix Energy Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+3,Anchor Controls Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+4,Delta Prime Aero Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+5,Stellar Semiconductor Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+6,Summit Aero Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+7,Atlas Solutions Sdn Bhd,F&B / Hospitality,Malaysia,Malaysia,FY2024,Existing
+8,Crest Automation Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+9,Nimbus Process Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+10,Orion Manufacturing Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+11,Summit Instruments Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+12,Vanguard Manufacturing Sdn Bhd,Healthcare,Malaysia,Malaysia,FY2024,Existing
+13,Orion Laboratories Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+14,Orion Aero Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+15,Granite Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+16,Polaris Automation Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+17,Delta Prime Marine Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+18,Delta Prime Diagnostics Inc,HVACR / Building Management,Philippines,Philippines,FY2024,Existing
+19,Catalyst Laboratories Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+20,Polaris Semiconductor Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+21,Delta Prime Automation Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+22,Catalyst Facilities Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+23,Equinox Logistics Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+24,Sentinel Pharma Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2024,Existing
+25,Keystone Industries Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+26,Cascade Pharma Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+27,Delta Prime Engineering Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+28,Cardinal Manufacturing Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+29,Frontier Automation Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+30,Horizon Manufacturing Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+31,Stellar Pharma Sdn Bhd,F&B / Hospitality,Malaysia,Malaysia,FY2024,Existing
+32,Lumen Aero Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+33,Beacon Controls Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2025,New
+34,Cascade Energy Co Ltd,Marine & Offshore,Vietnam,Vietnam,FY2024,Existing
+35,Helix Solutions Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2025,New
+36,Emerald Petrochem Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+37,Orion Pharma Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+38,Nimbus Manufacturing Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+39,Synergy Facilities Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+40,Vanguard Systems PT,Pharmaceutical & Life Sciences,Indonesia,Indonesia,FY2025,New
+41,Fortress Technologies Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+42,Frontier Logistics Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+43,Anchor Controls Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2025,New
+44,Catalyst Facilities PT,Logistics / Warehousing,Indonesia,Indonesia,FY2024,Existing
+45,Summit Logistics Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+46,Cascade Marine Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+47,Cascade Solutions Co Ltd,Semiconductor & Electronics,Thailand,Thailand,FY2024,Existing
+48,Catalyst Systems Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2025,New
+49,Orion Industries Co Ltd,Pharmaceutical & Life Sciences,Vietnam,Vietnam,FY2024,Existing
+50,Atlas Aero Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+51,Pinnacle Systems Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+52,Crest Aero Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+53,Cardinal Manufacturing Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2024,Existing
+54,Stellar Facilities Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2024,Existing
+55,Cardinal Instruments Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+56,Orion Systems Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+57,Catalyst Technologies PT,Pharmaceutical & Life Sciences,Indonesia,Indonesia,FY2025,New
+58,Summit Manufacturing Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+59,Beacon Solutions Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+60,Atlas Controls Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+61,Catalyst Petrochem Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+62,Fortress Controls Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+63,Atlas Solutions Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+64,Atlas Process PT,Logistics / Warehousing,Indonesia,Indonesia,FY2024,Existing
+65,Frontier Technologies Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2024,Existing
+66,Equinox Pharma PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+67,Quantum Controls Co Ltd,Semiconductor & Electronics,Thailand,Thailand,FY2024,Existing
+68,Quantum Petrochem Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+69,Synergy Aero Inc,Marine & Offshore,Philippines,Philippines,FY2024,Existing
+70,Stellar Marine Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+71,Keystone Industries Co Ltd,Oil & Gas / Petrochemical,Vietnam,Vietnam,FY2024,Existing
+72,Horizon Controls Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+73,Stellar Manufacturing Co Ltd,Oil & Gas / Petrochemical,Thailand,Thailand,FY2024,Existing
+74,Pinnacle Diagnostics PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+75,Polaris Diagnostics Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+76,Synergy Manufacturing Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+77,Anchor Facilities Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2025,New
+78,Vanguard Laboratories PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+79,Vertex Pharma Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+80,Equinox Automation Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+81,Nimbus Industries Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+82,Horizon Facilities Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+83,Polaris Petrochem Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+84,Atlas Systems PT,F&B / Hospitality,Indonesia,Indonesia,FY2024,Existing
+85,Frontier Technologies PT,HVACR / Building Management,Indonesia,Indonesia,FY2024,Existing
+86,Emerald Aero PT,F&B / Hospitality,Indonesia,Indonesia,FY2024,Existing
+87,Pinnacle Instruments Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+88,Beacon Facilities Pte Ltd,Others,Singapore,Singapore,FY2025,New
+89,Cardinal Petrochem Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+90,Trident Process Sdn Bhd,Oil & Gas / Petrochemical,Malaysia,Malaysia,FY2024,Existing
+91,Stellar Laboratories Co Ltd,Logistics / Warehousing,Vietnam,Vietnam,FY2024,Existing
+92,Keystone Energy Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+93,Summit Energy Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+94,Pinnacle Marine Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+95,Vanguard Systems Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+96,Fortress Manufacturing PT,Logistics / Warehousing,Indonesia,Indonesia,FY2024,Existing
+97,Orion Diagnostics Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+98,Vertex Process Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+99,Helix Logistics PT,HVACR / Building Management,Indonesia,Indonesia,FY2024,Existing
+100,Lumen Semiconductor Sdn Bhd,Others,Malaysia,Malaysia,FY2024,Existing
+101,Pinnacle Semiconductor Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+102,Cardinal Semiconductor Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+103,Frontier Aero Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+104,Granite Laboratories Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2025,New
+105,Vanguard Pharma PT,Others,Indonesia,Indonesia,FY2025,New
+106,Beacon Petrochem Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2025,New
+107,Pinnacle Industries Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+108,Stellar Laboratories PT,Others,Indonesia,Indonesia,FY2024,Existing
+109,Vanguard Instruments Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+110,Catalyst Aero Sdn Bhd,Laboratories,Malaysia,Malaysia,FY2024,Existing
+111,Delta Prime Semiconductor Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+112,Delta Prime Instruments Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+113,Trident Industries Sdn Bhd,Others,Malaysia,Malaysia,FY2024,Existing
+114,Emerald Automation Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2025,New
+115,Vertex Engineering Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+116,Crest Engineering Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2025,New
+117,Apex Instruments Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+118,Cascade Laboratories Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2025,New
+119,Nimbus Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+120,Meridian Bay Pharma Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+121,Meridian Bay Energy Sdn Bhd,Others,Malaysia,Malaysia,FY2024,Existing
+122,Equinox Solutions Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+123,Lumen Laboratories Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+124,Pinnacle Marine Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+125,Vertex Petrochem Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+126,Catalyst Aero Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+127,Catalyst Process Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+128,Beacon Process Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2025,New
+129,Orion Process Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+130,Emerald Pharma Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+131,Meridian Bay Diagnostics Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+132,Beacon Pharma Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+133,Equinox Process Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+134,Vanguard Laboratories Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+135,Equinox Diagnostics Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+136,Cascade Energy Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+137,Anchor Aero Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2025,New
+138,Brightline Laboratories Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2025,New
+139,Orion Controls Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+140,Synergy Marine Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2024,Existing
+141,Crest Instruments Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+142,Granite Instruments Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+143,Sentinel Process Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+144,Meridian Bay Petrochem Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2025,New
+145,Trident Technologies Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2025,New
+146,Stellar Controls Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+147,Vanguard Automation Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+148,Crest Process Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+149,Zenith Controls PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+150,Brightline Controls Inc,Pharmaceutical & Life Sciences,Philippines,Philippines,FY2025,New
+151,Zenith Manufacturing Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+152,Nimbus Instruments PT,Pharmaceutical & Life Sciences,Indonesia,Indonesia,FY2024,Existing
+153,Sentinel Facilities Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+154,Emerald Semiconductor Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+155,Frontier Manufacturing Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+156,Vertex Laboratories PT,Data Centre / Facility Mgmt,Indonesia,Indonesia,FY2024,Existing
+157,Vanguard Facilities Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+158,Sentinel Controls Sdn Bhd,Oil & Gas / Petrochemical,Malaysia,Malaysia,FY2024,Existing
+159,Helix Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+160,Crest Engineering Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+161,Fortress Industries Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+162,Trident Engineering Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+163,Quantum Logistics Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2025,New
+164,Frontier Energy Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+165,Apex Automation Co Ltd,Logistics / Warehousing,Vietnam,Vietnam,FY2025,New
+166,Delta Prime Semiconductor PT,Oil & Gas / Petrochemical,Indonesia,Indonesia,FY2024,Existing
+167,Summit Systems Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+168,Sentinel Marine Inc,Semiconductor & Electronics,Philippines,Philippines,FY2024,Existing
+169,Stellar Technologies Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+170,Stellar Facilities Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+171,Pinnacle Controls Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+172,Orion Automation Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+173,Crest Pharma Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+174,Granite Industries Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+175,Brightline Industries Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+176,Vanguard Process Co Ltd,HVACR / Building Management,Thailand,Thailand,FY2024,Existing
+177,Sentinel Marine Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+178,Trident Energy Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+179,Vanguard Manufacturing Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2024,Existing
+180,Horizon Logistics Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+181,Frontier Process Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+182,Granite Marine Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+183,Frontier Controls Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+184,Delta Prime Petrochem Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+185,Nimbus Systems Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+186,Polaris Diagnostics Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+187,Frontier Industries Sdn Bhd,Oil & Gas / Petrochemical,Malaysia,Malaysia,FY2024,Existing
+188,Crest Facilities Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+189,Keystone Facilities Sdn Bhd,Oil & Gas / Petrochemical,Malaysia,Malaysia,FY2025,New
+190,Orion Facilities Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+191,Summit Instruments Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+192,Trident Manufacturing Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+193,Nimbus Instruments Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+194,Granite Manufacturing Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+195,Catalyst Engineering Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2025,New
+196,Beacon Technologies Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+197,Quantum Laboratories Pte Ltd,Healthcare,Singapore,Singapore,FY2024,Existing
+198,Cascade Solutions Pte Ltd,Healthcare,Singapore,Singapore,FY2024,Existing
+199,Catalyst Controls Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+200,Anchor Petrochem Sdn Bhd,F&B / Hospitality,Malaysia,Malaysia,FY2024,Existing
+201,Crest Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+202,Keystone Pharma Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2025,New
+203,Cardinal Pharma Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+204,Apex Solutions Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+205,Nimbus Petrochem Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+206,Delta Prime Solutions Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+207,Keystone Instruments Pte Ltd,Healthcare,Singapore,Singapore,FY2025,New
+208,Emerald Logistics Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+209,Equinox Marine PT,Oil & Gas / Petrochemical,Indonesia,Indonesia,FY2024,Existing
+210,Granite Instruments Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+211,Fortress Diagnostics Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2025,New
+212,Pinnacle Solutions Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+213,Brightline Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+214,Keystone Process Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2025,New
+215,Equinox Diagnostics Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+216,Sentinel Engineering Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+217,Cascade Energy Inc,Pharmaceutical & Life Sciences,Philippines,Philippines,FY2025,New
+218,Nimbus Solutions PT,HVACR / Building Management,Indonesia,Indonesia,FY2024,Existing
+219,Atlas Manufacturing Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+220,Beacon Instruments Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+221,Synergy Petrochem Sdn Bhd,F&B / Hospitality,Malaysia,Malaysia,FY2024,Existing
+222,Cardinal Marine Inc,Laboratories,Philippines,Philippines,FY2024,Existing
+223,Vertex Instruments Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+224,Polaris Facilities Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+225,Equinox Solutions Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+226,Granite Technologies Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+227,Anchor Engineering Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+228,Sentinel Semiconductor Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+229,Crest Energy Sdn Bhd,Laboratories,Malaysia,Malaysia,FY2024,Existing
+230,Pinnacle Controls Sdn Bhd,Pharmaceutical & Life Sciences,Malaysia,Malaysia,FY2024,Existing
+231,Stellar Marine Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+232,Fortress Semiconductor Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+233,Emerald Engineering Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+234,Equinox Instruments Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+235,Nimbus Pharma Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+236,Vanguard Process Pte Ltd,Healthcare,Singapore,Singapore,FY2025,New
+237,Quantum Marine Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+238,Orion Marine Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+239,Polaris Marine Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+240,Quantum Semiconductor PT,Healthcare,Indonesia,Indonesia,FY2024,Existing
+241,Frontier Semiconductor Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+242,Vanguard Semiconductor Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2024,Existing
+243,Cardinal Energy Co Ltd,Logistics / Warehousing,Thailand,Thailand,FY2024,Existing
+244,Brightline Diagnostics Pte Ltd,Healthcare,Singapore,Singapore,FY2024,Existing
+245,Fortress Process Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2024,Existing
+246,Orion Pharma Inc,F&B / Hospitality,Philippines,Philippines,FY2024,Existing
+247,Lumen Petrochem Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2025,New
+248,Summit Diagnostics PT,Data Centre / Facility Mgmt,Indonesia,Indonesia,FY2024,Existing
+249,Cascade Industries Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+250,Fortress Petrochem Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+251,Vertex Marine Inc,F&B / Hospitality,Philippines,Philippines,FY2024,Existing
+252,Crest Diagnostics Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+253,Orion Instruments PT,Oil & Gas / Petrochemical,Indonesia,Indonesia,FY2024,Existing
+254,Frontier Laboratories Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2024,Existing
+255,Zenith Instruments Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+256,Fortress Engineering Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+257,Sentinel Petrochem Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+258,Synergy Instruments Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+259,Trident Logistics Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+260,Delta Prime Diagnostics Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+261,Emerald Petrochem Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2025,New
+262,Nimbus Petrochem PT,Logistics / Warehousing,Indonesia,Indonesia,FY2025,New
+263,Helix Facilities Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+264,Meridian Bay Technologies Sdn Bhd,Logistics / Warehousing,Malaysia,Malaysia,FY2024,Existing
+265,Lumen Petrochem Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2025,New
+266,Emerald Automation PT,HVACR / Building Management,Indonesia,Indonesia,FY2024,Existing
+267,Vertex Industries Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+268,Helix Technologies Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2024,Existing
+269,Cardinal Systems Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+270,Vertex Instruments Co Ltd,Aerospace,Vietnam,Vietnam,FY2024,Existing
+271,Frontier Laboratories Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+272,Equinox Controls Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2024,Existing
+273,Polaris Aero Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+274,Meridian Bay Technologies Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+275,Pinnacle Marine PT,Aerospace,Indonesia,Indonesia,FY2024,Existing
+276,Fortress Pharma Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+277,Lumen Systems Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+278,Horizon Laboratories Inc,Data Centre / Facility Mgmt,Philippines,Philippines,FY2024,Existing
+279,Summit Diagnostics Inc,Oil & Gas / Petrochemical,Philippines,Philippines,FY2024,Existing
+280,Vanguard Petrochem Pte Ltd,Others,Singapore,Singapore,FY2025,New
+281,Stellar Logistics Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+282,Summit Engineering Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+283,Stellar Solutions Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+284,Cascade Facilities Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+285,Pinnacle Industries Sdn Bhd,Laboratories,Malaysia,Malaysia,FY2024,Existing
+286,Meridian Bay Energy Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+287,Apex Technologies Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2025,New
+288,Emerald Controls Pte Ltd,Marine & Offshore,Singapore,Singapore,FY2024,Existing
+289,Keystone Facilities Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+290,Vanguard Petrochem PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+291,Fortress Facilities Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+292,Fortress Energy Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+293,Zenith Aero Co Ltd,Laboratories,Vietnam,Vietnam,FY2024,Existing
+294,Helix Laboratories Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+295,Cascade Aero Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+296,Cardinal Engineering Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+297,Anchor Automation PT,Marine & Offshore,Indonesia,Indonesia,FY2024,Existing
+298,Fortress Manufacturing Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+299,Nimbus Diagnostics Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+300,Lumen Instruments Co Ltd,Healthcare,Vietnam,Vietnam,FY2025,New
+301,Quantum Aero Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+302,Keystone Laboratories Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+303,Nimbus Technologies Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+304,Delta Prime Process Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+305,Catalyst Technologies Inc,F&B / Hospitality,Philippines,Philippines,FY2024,Existing
+306,Beacon Marine Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+307,Equinox Engineering Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+308,Helix Logistics Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+309,Equinox Instruments Co Ltd,Marine & Offshore,Vietnam,Vietnam,FY2024,Existing
+310,Orion Solutions Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+311,Pinnacle Process Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+312,Cardinal Automation Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+313,Pinnacle Technologies Pte Ltd,Others,Singapore,Singapore,FY2024,Existing
+314,Emerald Aero Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+315,Zenith Marine Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2025,New
+316,Sentinel Controls Pte Ltd,Aerospace,Singapore,Singapore,FY2024,Existing
+317,Keystone Automation PT,Marine & Offshore,Indonesia,Indonesia,FY2024,Existing
+318,Lumen Semiconductor Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+319,Synergy Marine Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2025,New
+320,Catalyst Systems Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+321,Synergy Energy Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+322,Vertex Laboratories Sdn Bhd,Aerospace,Malaysia,Malaysia,FY2024,Existing
+323,Vanguard Marine Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2024,Existing
+324,Zenith Diagnostics Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+325,Crest Automation Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+326,Apex Diagnostics Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+327,Pinnacle Solutions Sdn Bhd,Semiconductor & Electronics,Malaysia,Malaysia,FY2024,Existing
+328,Helix Semiconductor Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+329,Frontier Instruments Sdn Bhd,Data Centre / Facility Mgmt,Malaysia,Malaysia,FY2024,Existing
+330,Orion Industries Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+331,Granite Industries Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+332,Cardinal Logistics PT,Healthcare,Indonesia,Indonesia,FY2024,Existing
+333,Polaris Process Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+334,Sentinel Energy Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+335,Anchor Diagnostics Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+336,Brightline Automation Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+337,Fortress Marine Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+338,Granite Solutions PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing
+339,Polaris Logistics Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+340,Crest Process PT,Healthcare,Indonesia,Indonesia,FY2024,Existing
+341,Catalyst Diagnostics Inc,F&B / Hospitality,Philippines,Philippines,FY2024,Existing
+342,Sentinel Solutions Pte Ltd,HVACR / Building Management,Singapore,Singapore,FY2024,Existing
+343,Quantum Industries PT,Healthcare,Indonesia,Indonesia,FY2024,Existing
+344,Beacon Engineering Pte Ltd,Oil & Gas / Petrochemical,Singapore,Singapore,FY2024,Existing
+345,Orion Logistics Pte Ltd,Laboratories,Singapore,Singapore,FY2024,Existing
+346,Catalyst Instruments Pte Ltd,F&B / Hospitality,Singapore,Singapore,FY2024,Existing
+347,Cascade Diagnostics Pte Ltd,Data Centre / Facility Mgmt,Singapore,Singapore,FY2024,Existing
+348,Cardinal Systems Sdn Bhd,Marine & Offshore,Malaysia,Malaysia,FY2024,Existing
+349,Quantum Solutions Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+350,Keystone Marine Co Ltd,Others,Vietnam,Vietnam,FY2024,Existing
+351,Zenith Pharma Pte Ltd,Logistics / Warehousing,Singapore,Singapore,FY2024,Existing
+352,Vertex Controls Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+353,Anchor Technologies Pte Ltd,Semiconductor & Electronics,Singapore,Singapore,FY2024,Existing
+354,Trident Petrochem Sdn Bhd,Oil & Gas / Petrochemical,Malaysia,Malaysia,FY2024,Existing
+355,Stellar Laboratories Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+356,Anchor Laboratories Pte Ltd,Pharmaceutical & Life Sciences,Singapore,Singapore,FY2024,Existing
+357,Catalyst Laboratories Sdn Bhd,HVACR / Building Management,Malaysia,Malaysia,FY2024,Existing
+358,Fortress Solutions Sdn Bhd,F&B / Hospitality,Malaysia,Malaysia,FY2024,Existing
+359,Anchor Process Sdn Bhd,Laboratories,Malaysia,Malaysia,FY2024,Existing
+360,Frontier Pharma PT,Semiconductor & Electronics,Indonesia,Indonesia,FY2024,Existing

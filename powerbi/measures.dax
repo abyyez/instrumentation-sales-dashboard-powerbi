@@ -1,0 +1,93 @@
+// =====================================================================
+//  Meridian Instruments — DAX measures
+//  Paste these into Power BI Desktop (create a dedicated "_Measures" table,
+//  or add them to FactSales). Names match the build guide and report pages.
+//  DimDate must be marked as a Date table (Table tools > Mark as date table).
+// =====================================================================
+
+// ---------- Core revenue & profitability -----------------------------
+
+Total Revenue =
+SUM ( FactSales[Revenue] )
+
+Total Cost =
+SUM ( FactSales[Cost] )
+
+Gross Profit =
+[Total Revenue] - [Total Cost]
+
+Gross Margin % =
+DIVIDE ( [Gross Profit], [Total Revenue] )
+
+Quantity Sold =
+SUM ( FactSales[Quantity] )
+
+Order Count =
+DISTINCTCOUNT ( FactSales[OrderID] )
+
+Average Order Value =
+DIVIDE ( [Total Revenue], [Order Count] )
+
+
+// ---------- Time intelligence (year on year) -------------------------
+// FY = calendar year in this model, so a standard 1-year shift works.
+
+Revenue PY =
+CALCULATE ( [Total Revenue], DATEADD ( DimDate[Date], -1, YEAR ) )
+
+YoY Growth Value =
+[Total Revenue] - [Revenue PY]
+
+YoY Growth % =
+DIVIDE ( [Total Revenue] - [Revenue PY], [Revenue PY] )
+
+
+// ---------- Customers -------------------------------------------------
+
+New Customer Revenue =
+CALCULATE ( [Total Revenue], DimCustomer[CustomerType] = "New" )
+
+New Customer Revenue % =
+DIVIDE ( [New Customer Revenue], [Total Revenue] )
+
+Customer Count =
+DISTINCTCOUNT ( FactSales[CustomerKey] )
+
+
+// ---------- Sales-team targets ---------------------------------------
+
+Annual Target FY2025 =
+SUM ( DimSalesRep[AnnualTargetFY2025] )
+
+Target Attainment % =
+DIVIDE ( [Total Revenue], [Annual Target FY2025] )
+
+
+// ---------- Quotation pipeline & conversion --------------------------
+
+Total Quoted =
+SUM ( FactQuotation[QuotedValue] )
+
+Won Value =
+CALCULATE ( [Total Quoted], FactQuotation[Status] = "Won" )
+
+Open Value =
+CALCULATE ( [Total Quoted], FactQuotation[Status] = "Open" )
+
+Lost Value =
+CALCULATE ( [Total Quoted], FactQuotation[Status] = "Lost" )
+
+Conversion % =                       // value-weighted win rate
+DIVIDE ( [Won Value], [Total Quoted] )
+
+
+// ---------- Display helpers (optional) -------------------------------
+
+Revenue (SGD M) =
+DIVIDE ( [Total Revenue], 1000000 )
+
+% of Total Revenue =                 // for share-of-total visuals
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALLSELECTED () )
+)

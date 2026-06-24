@@ -1,0 +1,142 @@
+ProductKey,ProductName,Category,Brand,BusinessLine
+1,Sensorra Temperature 1001,Temperature,Sensorra,Product Distribution
+2,Metricon Temperature 1002,Temperature,Metricon,Product Distribution
+3,Metricon Temperature 1003,Temperature,Metricon,Product Distribution
+4,Hydrosense Temperature 1004,Temperature,Hydrosense,Product Distribution
+5,FlowMetrix Temperature 1005,Temperature,FlowMetrix,Product Distribution
+6,Meridian Temperature 1006,Temperature,Meridian Sensing,Product Distribution
+7,Sensorra Temperature 1007,Temperature,Sensorra,Product Distribution
+8,Meridian Temperature 1008,Temperature,Meridian Sensing,Product Distribution
+9,Meridian Temperature 1009,Temperature,Meridian Sensing,Product Distribution
+10,Hydrosense Temperature 1010,Temperature,Hydrosense,Product Distribution
+11,Metricon Temperature 1011,Temperature,Metricon,Product Distribution
+12,Datalux Temperature 1012,Temperature,Datalux,Product Distribution
+13,Aeroline Temperature 1013,Temperature,Aeroline,Product Distribution
+14,Veritherm Temperature 1014,Temperature,Veritherm,Product Distribution
+15,Thermaq Temperature 1015,Temperature,Thermaq,Product Distribution
+16,FlowMetrix Temperature 1016,Temperature,FlowMetrix,Product Distribution
+17,Sensorra Temperature 1017,Temperature,Sensorra,Product Distribution
+18,Aeroline Temperature 1018,Temperature,Aeroline,Product Distribution
+19,Sensorra Temperature 1019,Temperature,Sensorra,Product Distribution
+20,Metricon Flow 1020,Flow & Level,Metricon,Product Distribution
+21,Meridian Flow 1021,Flow & Level,Meridian Sensing,Product Distribution
+22,GasGuardia Flow 1022,Flow & Level,GasGuardia,Product Distribution
+23,Aeroline Flow 1023,Flow & Level,Aeroline,Product Distribution
+24,FlowMetrix Flow 1024,Flow & Level,FlowMetrix,Product Distribution
+25,Thermaq Flow 1025,Flow & Level,Thermaq,Product Distribution
+26,Meridian Flow 1026,Flow & Level,Meridian Sensing,Product Distribution
+27,Datalux Flow 1027,Flow & Level,Datalux,Product Distribution
+28,Sensorra Flow 1028,Flow & Level,Sensorra,Product Distribution
+29,Meridian Flow 1029,Flow & Level,Meridian Sensing,Product Distribution
+30,Thermaq Flow 1030,Flow & Level,Thermaq,Product Distribution
+31,Sensorra Flow 1031,Flow & Level,Sensorra,Product Distribution
+32,Hydrosense Environment 1032,Environment,Hydrosense,Product Distribution
+33,Meridian Environment 1033,Environment,Meridian Sensing,Product Distribution
+34,Veritherm Environment 1034,Environment,Veritherm,Product Distribution
+35,Aeroline Environment 1035,Environment,Aeroline,Product Distribution
+36,Sensorra Environment 1036,Environment,Sensorra,Product Distribution
+37,Datalux Environment 1037,Environment,Datalux,Product Distribution
+38,Thermaq Environment 1038,Environment,Thermaq,Product Distribution
+39,Datalux Environment 1039,Environment,Datalux,Product Distribution
+40,Hydrosense Environment 1040,Environment,Hydrosense,Product Distribution
+41,Datalux Environment 1041,Environment,Datalux,Product Distribution
+42,Pyrolux Air 1042,Air Flow,Pyrolux,Product Distribution
+43,Datalux Air 1043,Air Flow,Datalux,Product Distribution
+44,Caldera Air 1044,Air Flow,Caldera Metrology,Product Distribution
+45,Sensorra Air 1045,Air Flow,Sensorra,Product Distribution
+46,Meridian Air 1046,Air Flow,Meridian Sensing,Product Distribution
+47,Datalux Air 1047,Air Flow,Datalux,Product Distribution
+48,Aeroline Air 1048,Air Flow,Aeroline,Product Distribution
+49,Veritherm Air 1049,Air Flow,Veritherm,Product Distribution
+50,Hydrosense Air 1050,Air Flow,Hydrosense,Product Distribution
+51,Caldera Indoor 1051,Indoor Air Quality (IAQ),Caldera Metrology,Product Distribution
+52,FlowMetrix Indoor 1052,Indoor Air Quality (IAQ),FlowMetrix,Product Distribution
+53,Meridian Indoor 1053,Indoor Air Quality (IAQ),Meridian Sensing,Product Distribution
+54,Meridian Indoor 1054,Indoor Air Quality (IAQ),Meridian Sensing,Product Distribution
+55,Sensorra Indoor 1055,Indoor Air Quality (IAQ),Sensorra,Product Distribution
+56,GasGuardia Indoor 1056,Indoor Air Quality (IAQ),GasGuardia,Product Distribution
+57,FlowMetrix Indoor 1057,Indoor Air Quality (IAQ),FlowMetrix,Product Distribution
+58,Meridian Recorder 1058,Recorder & Datalogger,Meridian Sensing,Product Distribution
+59,GasGuardia Recorder 1059,Recorder & Datalogger,GasGuardia,Product Distribution
+60,Pyrolux Recorder 1060,Recorder & Datalogger,Pyrolux,Product Distribution
+61,Aeroline Recorder 1061,Recorder & Datalogger,Aeroline,Product Distribution
+62,Datalux Recorder 1062,Recorder & Datalogger,Datalux,Product Distribution
+63,Veritherm Recorder 1063,Recorder & Datalogger,Veritherm,Product Distribution
+64,Thermaq Recorder 1064,Recorder & Datalogger,Thermaq,Product Distribution
+65,Aeroline Ex-Proof 1065,Ex-Proof / Intrinsically Safe,Aeroline,Product Distribution
+66,Datalux Ex-Proof 1066,Ex-Proof / Intrinsically Safe,Datalux,Product Distribution
+67,Pyrolux Ex-Proof 1067,Ex-Proof / Intrinsically Safe,Pyrolux,Product Distribution
+68,Pyrolux Ex-Proof 1068,Ex-Proof / Intrinsically Safe,Pyrolux,Product Distribution
+69,Meridian Ex-Proof 1069,Ex-Proof / Intrinsically Safe,Meridian Sensing,Product Distribution
+70,Veritherm Ex-Proof 1070,Ex-Proof / Intrinsically Safe,Veritherm,Product Distribution
+71,Pyrolux Pressure 1071,Pressure,Pyrolux,Product Distribution
+72,Sensorra Pressure 1072,Pressure,Sensorra,Product Distribution
+73,Aeroline Pressure 1073,Pressure,Aeroline,Product Distribution
+74,Caldera Pressure 1074,Pressure,Caldera Metrology,Product Distribution
+75,Datalux Pressure 1075,Pressure,Datalux,Product Distribution
+76,GasGuardia Humidity 1076,Humidity,GasGuardia,Product Distribution
+77,Meridian Humidity 1077,Humidity,Meridian Sensing,Product Distribution
+78,Veritherm Humidity 1078,Humidity,Veritherm,Product Distribution
+79,Datalux Portable 1079,Portable Instruments,Datalux,Product Distribution
+80,Datalux Portable 1080,Portable Instruments,Datalux,Product Distribution
+81,Veritherm Portable 1081,Portable Instruments,Veritherm,Product Distribution
+82,Meridian Calibrator 1082,Calibrator,Meridian Sensing,Manufacturing
+83,Caldera Calibrator 1083,Calibrator,Caldera Metrology,Manufacturing
+84,Veritherm Calibrator 1084,Calibrator,Veritherm,Manufacturing
+85,Veritherm Calibrator 1085,Calibrator,Veritherm,Manufacturing
+86,Datalux Calibrator 1086,Calibrator,Datalux,Manufacturing
+87,Sensorra Calibrator 1087,Calibrator,Sensorra,Manufacturing
+88,Meridian Calibrator 1088,Calibrator,Meridian Sensing,Manufacturing
+89,Meridian Calibrator 1089,Calibrator,Meridian Sensing,Manufacturing
+90,Meridian Calibrator 1090,Calibrator,Meridian Sensing,Manufacturing
+91,Meridian Calibrator 1091,Calibrator,Meridian Sensing,Manufacturing
+92,Meridian Calibrator 1092,Calibrator,Meridian Sensing,Manufacturing
+93,Meridian Recorder 1093,Recorder & Datalogger,Meridian Sensing,Manufacturing
+94,Meridian Recorder 1094,Recorder & Datalogger,Meridian Sensing,Manufacturing
+95,FlowMetrix Recorder 1095,Recorder & Datalogger,FlowMetrix,Manufacturing
+96,Meridian Recorder 1096,Recorder & Datalogger,Meridian Sensing,Manufacturing
+97,Pyrolux Recorder 1097,Recorder & Datalogger,Pyrolux,Manufacturing
+98,Meridian Recorder 1098,Recorder & Datalogger,Meridian Sensing,Manufacturing
+99,Pyrolux Recorder 1099,Recorder & Datalogger,Pyrolux,Manufacturing
+100,Meridian Calibration 1100,Calibration Service,Meridian Service,Calibration
+101,Meridian Calibration 1101,Calibration Service,Meridian Service,Calibration
+102,Meridian Calibration 1102,Calibration Service,Meridian Service,Calibration
+103,Meridian Calibration 1103,Calibration Service,Meridian Service,Calibration
+104,Meridian Calibration 1104,Calibration Service,Meridian Service,Calibration
+105,Meridian Calibration 1105,Calibration Service,Meridian Service,Calibration
+106,Meridian Calibration 1106,Calibration Service,Meridian Service,Calibration
+107,Meridian Calibration 1107,Calibration Service,Meridian Service,Calibration
+108,Meridian Calibration 1108,Calibration Service,Meridian Service,Calibration
+109,Meridian Calibration 1109,Calibration Service,Meridian Service,Calibration
+110,Meridian Calibration 1110,Calibration Service,Meridian Service,Calibration
+111,Meridian Calibration 1111,Calibration Service,Meridian Service,Calibration
+112,Meridian Calibration 1112,Calibration Service,Meridian Service,Calibration
+113,Meridian Calibration 1113,Calibration Service,Meridian Service,Calibration
+114,Meridian Calibration 1114,Calibration Service,Meridian Service,Calibration
+115,Meridian Calibrator 1115,Calibrator,Meridian Service,Calibration
+116,Meridian Calibrator 1116,Calibrator,Meridian Service,Calibration
+117,Meridian Calibrator 1117,Calibrator,Meridian Service,Calibration
+118,Meridian Calibrator 1118,Calibrator,Meridian Service,Calibration
+119,Meridian Calibrator 1119,Calibrator,Meridian Service,Calibration
+120,Meridian Calibrator 1120,Calibrator,Meridian Service,Calibration
+121,Meridian Calibrator 1121,Calibrator,Meridian Service,Calibration
+122,Meridian Calibrator 1122,Calibrator,Meridian Service,Calibration
+123,Meridian Calibrator 1123,Calibrator,Meridian Service,Calibration
+124,Meridian Calibrator 1124,Calibrator,Meridian Service,Calibration
+125,Meridian Calibrator 1125,Calibrator,Meridian Service,Calibration
+126,Meridian Service 1126,Service Contract,Meridian Service,Maintenance & Repair
+127,Meridian Service 1127,Service Contract,Meridian Service,Maintenance & Repair
+128,Meridian Service 1128,Service Contract,Meridian Service,Maintenance & Repair
+129,Meridian Service 1129,Service Contract,Meridian Service,Maintenance & Repair
+130,Meridian Service 1130,Service Contract,Meridian Service,Maintenance & Repair
+131,Meridian Service 1131,Service Contract,Meridian Service,Maintenance & Repair
+132,Meridian Service 1132,Service Contract,Meridian Service,Maintenance & Repair
+133,Meridian Service 1133,Service Contract,Meridian Service,Maintenance & Repair
+134,Meridian Service 1134,Service Contract,Meridian Service,Maintenance & Repair
+135,Meridian Service 1135,Service Contract,Meridian Service,Maintenance & Repair
+136,Meridian Repair 1136,Repair Service,Meridian Service,Maintenance & Repair
+137,Meridian Repair 1137,Repair Service,Meridian Service,Maintenance & Repair
+138,Meridian Repair 1138,Repair Service,Meridian Service,Maintenance & Repair
+139,Meridian Repair 1139,Repair Service,Meridian Service,Maintenance & Repair
+140,Meridian Repair 1140,Repair Service,Meridian Service,Maintenance & Repair
+141,Meridian Repair 1141,Repair Service,Meridian Service,Maintenance & Repair
