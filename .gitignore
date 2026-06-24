@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Office temp / lock files
+~$*
+
+# Power BI working files (rebuild from source via BUILD_GUIDE.md)
+*.pbix.tmp
+.pbi/

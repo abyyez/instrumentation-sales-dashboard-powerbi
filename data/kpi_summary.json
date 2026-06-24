@@ -1,0 +1,38 @@
+{
+  "company": "Meridian Instruments Pte Ltd",
+  "currency": "SGD",
+  "revenue_fy2025": 12280000,
+  "revenue_fy2024": 10603000,
+  "revenue_fy2025_m": 12.28,
+  "yoy_growth_pct": 15.8,
+  "gross_margin_pct": 37.0,
+  "orders_fy2025": 3200,
+  "conversion_pct": 29.3,
+  "singapore_share_pct": 64.3,
+  "nonsg_growth_pct": 44.4,
+  "new_customer_share_pct": 9.3,
+  "reps_beating_target": 4,
+  "reps_total": 7,
+  "top_rep": "Wei Jie Ong",
+  "top_rep_revenue_m": 3.17,
+  "top10_customer_share_pct": 13.6,
+  "line_margin_pct": {
+    "Calibration": 49.7,
+    "Maintenance & Repair": 42.6,
+    "Manufacturing": 52.0,
+    "Product Distribution": 27.1
+  },
+  "line_yoy_pct": {
+    "Calibration": 21.0,
+    "Maintenance & Repair": 10.0,
+    "Manufacturing": 27.0,
+    "Product Distribution": 12.0
+  },
+  "line_share_pct": {
+    "Calibration": 15.0,
+    "Maintenance & Repair": 10.0,
+    "Manufacturing": 20.0,
+    "Product Distribution": 55.0
+  },
+  "conversion_3pt_value_m": 1.26
+}
